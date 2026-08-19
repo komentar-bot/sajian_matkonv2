@@ -1,0 +1,309 @@
+%! TEX root = kayu_temu2.tex
+% the main TeX file which is intended to compile, :VimtexReload after adjustment
+% :h vimtex-tex-root
+\documentclass[../matkon.tex]{subfiles}
+
+% Pengaturan opsi slide notes
+\setbeameroption{show notes on second screen=right}
+
+\begin{document}
+
+\section{Pendahuluan}
+\label{sec:Pendahuluan}
+
+% ----------------------------------------------------------------------
+% Frame 1: Definsi Kayu
+% ----------------------------------------------------------------------
+\begin{frame}[mycolor=digiPH_gray,mytitle=standard,light]
+	\frametitle{Kayu}
+
+	Kayu dapat didefinisikan sebagai suatu bahan yang diperoleh dari hasil pemungutan pohon-pohon di hutan sebagai bagian dari pohon.
+
+	\vspace{0.3cm}
+	Berdasarkan tujuan penggunaannya, kayu dapat dibedakan menjadi:
+	\only<2->{\boldblue{kayu pertukangan}, \boldblue{kayu industri}, dan \boldblue{kayu bakar}.}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 2: Background Image Kayu
+% ----------------------------------------------------------------------
+\begin{frame}[t,mybg=bhnbangunan-kay1,mytitle=standard,light]
+	\frametitle{Kayu}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 3: Keunggulan Material Kayu
+% ----------------------------------------------------------------------
+\begin{frame}[t,mycolor=digiPH_leaf,mytitle=standard,dark]
+	\frametitle{Kayu}
+
+	\only<1->{
+		\txt{digiPH_gray}{digiPH_black}{Bila dibandingkan dengan material struktur lain, material kayu mempunyai berat jenis yang ringan dan proses pengerjaannya dapat dilakukan dengan peralatan yang sederhana dan ringan.}
+	}
+
+	\only<2->{
+		\vspace{0.3cm}
+		\txt{digiPH_leaf}{digiPH_white}{Sebagai bahan dari alam, kayu dapat terurai secara sempurna sehingga tidak ada istilah limbah pada konstruksi kayu (\textit{environmentally friendly}).}
+	}
+\end{frame}
+
+\section{Isi}
+\label{sec:Isi}
+
+% ----------------------------------------------------------------------
+% Frame 4: Sifat-sifat Kayu (dengan Slide Notes)
+% ----------------------------------------------------------------------
+\begin{frame}[t,mybg=bhnbangunan-bglight2,mytitle=standard,light]
+	\frametitle{Sifat-Sifat Kayu:}
+	\begin{itemize}
+		\item<1-> Kayu terdiri dari sel-sel dengan berbagai tipe dan struktur dinding, yang mengandung selulosa, hemiselulosa, dan lignin.
+		\item<2-> Kayu bersifat anisotropik, menunjukkan ketahanan berbeda tergantung arah pengujian.
+		\item<3-> Kayu bersifat higroskopis, dapat menyerap atau melepaskan air sesuai perubahan kelembaban dan suhu lingkungan.
+		\item<4-> Kayu rentan terhadap hama, penyakit, dan mudah terbakar, terutama saat kering.
+	\end{itemize}
+
+	\nit{1}{Ini adalah komponen utama yang memberikan kekuatan dan struktur pada kayu.}
+	\nit{4}{Untuk melindungi kayu dari kerentanan terhadap hama, penyakit, dan kebakaran, penting untuk menerapkan bahan pengawet dan perlakuan anti-jamur yang efektif. Selain itu, menjaga kelembaban kayu pada tingkat yang tepat dapat membantu mengurangi risiko kebakaran dan serangan hama.}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 5: Jenis Kayu (Gambar Overlay)
+% ----------------------------------------------------------------------
+\begin{frame}[t,mycolor=digiPH_white,mytitle=standard,light]
+	\frametitle{Jenis Kayu}
+
+	\centering
+	\includegraphics<1>[width=.9\textwidth]{bhnbangunan-kay2}
+	\includegraphics<2>[width=.9\textwidth]{bhnbangunan-kay3}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 6: Kuis 1
+% ----------------------------------------------------------------------
+\begin{frame}[mycolor=digiPH_red,mytitle=standard,dark]
+	\frametitle{Kuis}
+	\only<1->{\huge Berdasarkan tujuan penggunaannya, kayu dapat dibedakan menjadi...}
+	\only<2->{
+		\vspace{0.5cm}
+		\txt{digiPH_white}{digiPH_black}{\boldblue{kayu pertukangan}, \boldblue{kayu industri}, dan \boldblue{kayu bakar}.}
+	}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 7: Tekstur, Bau & Rasa
+% ----------------------------------------------------------------------
+\begin{frame}[t,mybg=bhnbangunan-bglight2,mytitle=standard,light]
+	\frametitle{Kayu}
+	\ltxt{digiPH_leaf}{digiPH_white}{
+		\textbf{Tekstur}\\
+		Tekstur adalah ukuran sel-sel kayu dan arah serat kayu.
+	}
+	\rtxt{digiPH_leaf}{digiPH_white}{
+		\textbf{Bau \& Rasa}\\
+		Bau dan rasa kayu mudah hilang bila kayu lama tersimpan di udara terbuka.
+	}
+
+	\nit{1-}{Berdasarkan teksturnya, kayu digolongkan menjadi: kayu bertekstur halus (giam, kulim, dll), kayu bertekstur sedang (jati, sonokeling, dll), dan kayu bertekstur kasar (kamper, meranti, dll).}
+	\nit{1-}{Beberapa jenis kayu mempunyai bau yang menyengat dan untuk menyatakan bau kayu tersebut, sering menggunakan bau dari benda lain, seperti bawang (kulim), zat penyamak (jati), kapur (kamper), dll.}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 8: Nilai Dekoratif, Akustik & Resonansi
+% ----------------------------------------------------------------------
+\begin{frame}[t,mybg=bhnbangunan-bglight2,mytitle=standard,light]
+	\frametitle{Kayu}
+
+	\ltxt{digiPH_ocean}{digiPH_white}{
+		\textbf{Nilai Dekoratif}\\
+		Nilai dekoratif tergantung dari warna kayu, pola kayu, arah serat kayu, kilap kayu, dll.
+	}
+
+	\rtxt{digiPH_ocean}{digiPH_white}{
+		\textbf{Sifat Akustik \& Resonansi}\\
+		Kemampuan meneruskan dan merespons getaran suara.
+	}
+
+	\nit{1-}{Kayu yang memiliki nilai dekoratif tinggi biasanya lebih diutamakan untuk membuat perabot rumah tangga daripada untuk keperluan arsitektur. Kayu yang memiliki nilai dekoratif, yaitu oak, jati, rengas, dan eboni.}
+	\nit{1-}{Akustik, kemampuan untuk meneruskan suara, berkaitan erat dengan elastisitas kayu.}
+	\nit{1-}{Resonansi, turut bergetarnya kayu akibat adanya gelombang suara. Kualitas nada yang dikeluarkan kayu sangat baik, sehingga banyak dipakai untuk bahan pembuatan alat musik.}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 9: Daya Hantar & Sifat Mekanis
+% ----------------------------------------------------------------------
+\begin{frame}[t,mybg=bhnbangunan-bglight2,mytitle=standard,light]
+	\frametitle{Kayu}
+
+	\ltxt{digiPH_ocean}{digiPH_white}{
+		\begin{itemize}
+			\item<1-2> Daya hantar panas
+			\item<2> Kekerasan
+		\end{itemize}
+	}
+
+	\rtxt{digiPH_ocean}{digiPH_white}{
+		\begin{itemize}
+			\item<1-2> Daya hantar listrik
+			\item<2> Sifat Mekanis
+		\end{itemize}
+	}
+
+	\centering
+	\includegraphics<3->[width=.9\textwidth]{../figures/bhnbangunan-serat.jpg}
+
+	\nit{2-}{Kayu-kayu yang keras termasuk kayu-kayu yang berat dan kayu yang lunak termasuk kayu yang ringan. Cara menetapkan kekerasan kayu adalah dengan memotong kayu arah melintang.}
+	\nit{2-}{Batang kayu merupakan benda yang anisotrop artinya kekuatannya untuk kesemua arah batang adalah tidak sama: Longitudinal, Radial, Tangensial.}
+	\nit{2-}{Misalnya, kayu lebih kuat dalam menahan beban sepanjang seratnya dibandingkan melintang serat. Oleh karena itu, dalam aplikasi struktural seperti balok dan tiang, orientasi serat harus diperhatikan.}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 10: Ketahanan & Keuletan
+% ----------------------------------------------------------------------
+\begin{frame}[t,mybg=bhnbangunan-bglight2,mytitle=standard,light]
+	\frametitle{Kayu}
+
+	\ltxt{digiPH_ocean}{digiPH_white}{
+		\begin{itemize}
+			\item<1-> Ketahanan Belah
+			\item<2-> Keuletan
+		\end{itemize}
+	}
+
+	\rtxt{digiPH_ocean}{digiPH_white}{
+		\begin{itemize}
+			\item<1-> Kekakuan
+			\item<2-> Kekerasan
+		\end{itemize}
+	}
+
+	\nit{1}{Ketahanan belah adalah kemampuan kayu untuk menahan belahan. Daya tahan kekuatan kayu terhadap tekanan belah paling rendah pada posisi searah serat.}
+	\nit{1}{Kekakuan adalah kemampuan kayu untuk menahan perubahan bentuk atau lengkungan. Kekakuan tersebut dinyatakan dalam modulus elastisitas.}
+	\nit{2}{Keuletan adalah kemampuan kayu untuk menyerap sejumlah tenaga yang relatif besar atau ketahanan terhadap kejutan/tegangan berulang.}
+	\nit{2}{Kekerasan adalah kemampuan kayu untuk menahan indentasi (tekanan setempat) atau kikisan pada permukaan.}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 11: Frame Dekoratif Super
+% ----------------------------------------------------------------------
+\begin{frame}[t,mybg=bhnbangunan-super,mytitle=standard,light]
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 12: Kelebihan Kayu
+% ----------------------------------------------------------------------
+\begin{frame}[t,mybg=bhnbangunan-bglight3,mytitle=standard,light]
+	\frametitle{Kelebihan Kayu}
+	\begin{itemize}
+		\item<1-> Memiliki berat jenis yang ringan, sehingga berat struktur menjadi lebih ringan;
+		\item<2-> Mudah didapat;
+		\item<3-> Pengerjaan yang mudah, menggunakan alat yang sederhana;
+		\item<4-> Memiliki nilai estetika yang tinggi;
+		\item<5-> Dapat dibudidayakan sebagai bahan dari alam;
+		\item<5-> Lebih aman terhadap bahaya gempa.
+	\end{itemize}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 13: Judul Kekurangan Kayu
+% ----------------------------------------------------------------------
+\begin{frame}[t,mybg=bhnbangunan-minion,mytitle=standard,light]
+	\begin{center}
+		\vspace{1cm}
+		\Large \textbf{Kekurangan Kayu}
+	\end{center}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 14: Kekurangan Kayu
+% ----------------------------------------------------------------------
+\begin{frame}[t,mybg=bhnbangunan-bglight3,mytitle=standard,light]
+	\frametitle{Kekurangan Kayu}
+	\begin{itemize}
+		\item Mudah dipengaruhi oleh iklim/cuaca;
+		\item Lendutan dapat terjadi pada keadaan kelembaban tinggi;
+		\item Mudah terserang serangga, jamur, dll;
+		\item Adanya cacat bawaan dan cacat alam, seperti mata kayu, pecah-pecah, dll;
+		\item Mudah terbakar.
+	\end{itemize}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 15: Kuis 2
+% ----------------------------------------------------------------------
+\begin{frame}[mycolor=digiPH_leaf,mytitle=standard,dark]
+	\frametitle{Kuis}
+	\only<1->{\txt{digiPH_white}{digiPH_black}{\boldblue{Sebutkan Jenis-Jenis Kayu!}}}
+	\only<2->{
+		\begin{itemize}
+			\item Keruing
+			\item Mahoni
+			\item Kelapa
+			\item Nangka
+		\end{itemize}
+	}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 16, 17, 18: Galeri Gambar Kayu
+% ----------------------------------------------------------------------
+\begin{frame}[mytitle=standard,c,mycolor=digiPH_white,light]
+	\centering
+	\includegraphics[width=.9\textwidth]{../figures/bhnbangunan-52-xlEj}
+\end{frame}
+
+\begin{frame}[mytitle=standard,c,mycolor=digiPH_white,light]
+	\centering
+	\includegraphics[width=.9\textwidth]{../figures/bhnbangunan-40-8dIw}
+\end{frame}
+
+\begin{frame}[mytitle=standard,c,mycolor=digiPH_white,light]
+	\centering
+	\includegraphics[width=.9\textwidth]{../figures/bhnbangunan-86-2K36}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 19: Cacat Pembentukan Batang
+% ----------------------------------------------------------------------
+\begin{frame}[mycolor=digiPH_gray,mytitle=standard,light]
+	\frametitle{Cacat Batang}
+	\only<1>{
+		\centering
+		\boldred{Cacat dalam pembentukan batang}\\[5pt]
+		\includegraphics[height=.8\textheight]{../figures/bhnbangunan-76-5E0i}
+	}
+	\only<2>{
+		\centering
+		\includegraphics[height=.85\textheight]{../figures/bhnbangunan-53-z3aq}
+	}
+	\only<3>{
+		\centering
+		\includegraphics[height=.85\textheight]{../figures/bhnbangunan-91-AvuV}
+	}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 20 & 21: Gambar Tambahan
+% ----------------------------------------------------------------------
+\begin{frame}[t,mycolor=digiPH_white,mytitle=standard,light]
+	\centering
+	\includegraphics[width=.9\textwidth]{../figures/bhnbangunan-22-8Z3h}
+\end{frame}
+
+\begin{frame}[t,mycolor=digiPH_white,mytitle=standard,light]
+	\centering
+	\includegraphics<1>[width=.9\textwidth]{bhnbangunan-45-3bWV}
+	\includegraphics<2>[width=.9\textwidth]{bhnbangunan-72-symx}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 22: Tugas
+% ----------------------------------------------------------------------
+\begin{frame}[t,mybg=bhnbangunan-tugas,mytitle=standard,light]
+	\frametitle{Tugas}
+	\begin{center}
+		\vspace{1cm}
+		\Large Buat esai terkait bahan bangunan \textbf{Batu-Batuan}.
+	\end{center}
+\end{frame}
+
+\end{document}

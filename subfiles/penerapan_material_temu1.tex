@@ -1,0 +1,273 @@
+%! TEX root = penerapan_material_temu1.tex
+% the main TeX file which is intended to compile, :VimtexReload after adjustment
+% this file should be included in the main file
+% :h vimtex-tex-root
+\documentclass[../matkon.tex]{subfiles}
+% ensure the class of docs
+
+\begin{document}
+
+% ----------------------------------------------------------------------
+% Frame 1: Data Diri
+% ----------------------------------------------------------------------
+\begin{frame}[t,mycolor=digiPH_gray,mytitle=standard,light]
+	\begin{center}
+		\begin{tabular}{ll}
+			\hline
+			Nama Lengkap            & : Muhammad Uliah Shafar  \\
+			Nama Pendek             & : Uliah, Shafar          \\
+			Tempat \& Tanggal Lahir & : Parepare, 26 Juni 1996 \\
+			Email                   & : ulshafar@ith.ac.id     \\
+		\end{tabular}
+	\end{center}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 2: Slide Gambar Overlay
+% ----------------------------------------------------------------------
+\bgdarkimg{../figures/bhnbangunan-uty.jpg}
+\bgdarkimg{../figures/bhnbangunan-undip.jpg}
+\bgdarkimg{../figures/bhnbangunan-uty.jpg}
+\bgdarkimg{../figures/bhnbangunan-bulu.jpg}
+\bgdarkimg{../figures/bhnbangunan-cad.jpg}
+\bgdarkimg{../figures/bhnbangunan-skp.jpg}
+
+
+% ----------------------------------------------------------------------
+% Frame 3: Pendahuluan Overview
+% ----------------------------------------------------------------------
+\begin{frame}[t,mycolor=digiPH_gray,mytitle=standard,light]
+	\frametitle{Pendahuluan}
+	\framesubtitle{Penerapan Material Konstruksi pada Konstruksi Bangunan}
+
+	\centering
+	\includegraphics[width=.9\textwidth]{bhnbangunan-overview}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 4 & 5: Penerapan Material 1 & 2
+% ----------------------------------------------------------------------
+\begin{frame}[t,mycolor=digiPH_gray,mytitle=standard,light]
+	\frametitle{Pendahuluan}
+	\framesubtitle{Penerapan Material pada Konstruksi Bangunan}
+
+	\ltxt{digiPH_gray}{digiPH_black}{
+		\begin{itemize}
+			\item<+-> Semen/Kapur -- digunakan untuk membuat mortar, beton, mengisi sambungan, retakan, dan plesteran.
+			\item<+-> Beton -- untuk pengecoran elemen struktural seperti pelat, kolom, balok, pondasi, dan lain-lain.
+			\item<+-> Batu bata \& batu -- untuk konstruksi dinding, pengisian plint, lantai, dan lain-lain.
+			\item<+-> Baja -- untuk elemen struktural.
+		\end{itemize}
+	}
+	\rtxt{digiPH_gray}{digiPH_black}{\includegraphics[width=.9\textwidth]{bhnbangunan-terapan}}
+\end{frame}
+
+\begin{frame}[t,mycolor=digiPH_gray,mytitle=standard,light]
+	\frametitle{Pendahuluan}
+	\framesubtitle{Penerapan Material Konstruksi pada Konstruksi Bangunan}
+
+	\ltxt{digiPH_gray}{digiPH_black}{
+		\begin{itemize}
+			\item<+-> Pasir \& agregat -- untuk pengisian plint, mortar.
+			\item<+-> Plastik -- untuk pekerjaan pipa (plumbing).
+			\item<+-> Kayu -- untuk pintu, jendela.
+			\item<+-> Kaca -- untuk pintu, jendela.
+			\item<+-> Logam -- untuk pintu/elemen arsitektural.
+		\end{itemize}
+	}
+	\rtxt{digiPH_gray}{digiPH_black}{\includegraphics[width=.9\textwidth]{bhnbangunan-terapan}}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 6: Teknik Transportasi
+% ----------------------------------------------------------------------
+\begin{frame}[t,mycolor=digiPH_gray,mytitle=standard,light]
+	\frametitle{Pendahuluan}
+	\framesubtitle{Penerapan Material pada Teknik Transportasi}
+
+	\utxt{digiPH_gray}{digiPH_black}{
+		\only<1>{Aplikasi material konstruksi dalam teknik transportasi sangat penting untuk memastikan kekuatan dan daya tahan jalan, rel, dan infrastruktur lainnya. Berikut adalah beberapa material yang sering digunakan:}
+		\only<2>{
+			\begin{itemize}
+				\item Bahan Bituminus \& Aspaltik untuk perkerasan fleksibel.
+				\item Beton untuk konstruksi perkerasan kaku, jalan ekspres, jalan raya, landasan pacu, bandara, dan lain-lain.
+				\item Baja untuk pembuatan rel kereta api.
+			\end{itemize}
+		}
+		\only<3>{
+			\begin{itemize}
+				\item Bahan Tanah untuk dasar \& fondasi, subgrade.
+				\item Agregat ballast di bawah rel kereta api, pada perkerasan fleksibel \& perkerasan kaku.
+				\item Bahan Konstruksi Lanjutan seperti geonet, geotekstil pada abutmen jembatan.
+			\end{itemize}
+		}
+	}
+	\bimg{.82\textwidth}{bhnbangunan-transportasi}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 7: Grid Gambar Transportasi
+% ----------------------------------------------------------------------
+\begin{frame}[t,mycolor=digiPH_white,mytitle=standard,light]
+	\begin{columns}[c]
+		\begin{column}{.5\textwidth}
+			\centering
+			\includegraphics[width=0.8\textwidth]{bhnbangunan-transport 1}
+		\end{column}
+		\begin{column}{.5\textwidth}
+			\centering
+			\includegraphics[width=0.8\textwidth]{bhnbangunan-transport 2}
+		\end{column}
+	\end{columns}
+	\vspace{0.5cm}
+	\begin{columns}[c]
+		\begin{column}{.5\textwidth}
+			\centering
+			\includegraphics[width=0.8\textwidth]{bhnbangunan-transport 3}
+		\end{column}
+		\begin{column}{.5\textwidth}
+			\centering
+			\includegraphics[width=0.8\textwidth]{bhnbangunan-transport 4}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 8: Teknik Lingkungan
+% ----------------------------------------------------------------------
+\begin{frame}[t,mycolor=digiPH_white,mytitle=standard,light]
+	\frametitle{Pendahuluan}
+	\framesubtitle{Penerapan pada Teknik Lingkungan}
+	Aplikasi material konstruksi dalam teknik lingkungan sangat penting untuk membangun fasilitas pengolahan air dan sanitasi. Berikut adalah beberapa material yang digunakan:
+
+	\only<1-2>{
+		\begin{itemize}
+			\item<+-> Semen beton, semen mortar, baja -- untuk membangun instalasi pengolahan air, instalasi pengolahan limbah, dan tangki air atas.
+			\item<+-> Pasir -- untuk filtrasi.
+		\end{itemize}
+	}
+	\only<3->{
+		\begin{itemize}
+			\item<+-> Pipa baja -- untuk mengalirkan air minum.
+			\item<+-> Pipa beton semen -- untuk mengalirkan air limbah.
+		\end{itemize}
+	}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 9: Teknik Irigasi
+% ----------------------------------------------------------------------
+\begin{frame}[t,mycolor=digiPH_gray,mytitle=standard,light]
+	\frametitle{Pendahuluan}
+	\framesubtitle{Penerapan pada Teknik Irigasi}
+	Aplikasi material konstruksi dalam teknik irigasi sangat penting untuk pembangunan bendungan, saluran air, dan sistem irigasi. Berikut adalah beberapa material yang digunakan:
+
+	\only<1-2>{
+		\begin{itemize}
+			\item<+-> Semen/kapur beton, mortar, baja, batu, bata, abu terbang -- untuk membangun bendungan, saluran air, reservoir, dan lain-lain.
+		\end{itemize}
+	}
+	\only<3->{
+		\begin{itemize}
+			\item<+-> Jenis plastik lanjutan seperti PVC, CPVC, HDPE -- untuk membuat sistem irigasi tetes dan sistem sprinkler.
+			\item<+-> Material lanjutan seperti geomembran -- untuk mengurangi erosi tanah.
+		\end{itemize}
+	}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 10: Survei dan Pemetaan
+% ----------------------------------------------------------------------
+\begin{frame}[t,mybg=../figures/bhnbangunan-teknik geo.jpg,mytitle=standard,light]
+	\frametitle{Pendahuluan}
+	\framesubtitle{Penerapan pada Teknik Survei dan Pemetaan}
+
+	\begin{columns}[c]
+		\begin{column}{.5\textwidth}
+			\centering
+			\includegraphics[width=0.8\textwidth]{../figures/bhnbangunan-survei 1.jpg}
+		\end{column}
+		\begin{column}{.5\textwidth}
+			\centering
+			\includegraphics[width=0.8\textwidth]{../figures/bhnbangunan-survei 2.jpg}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 11: Perencanaan
+% ----------------------------------------------------------------------
+\begin{frame}[t,mycolor=digiPH_gray,mytitle=standard,light]
+	\frametitle{Pendahuluan}
+	\framesubtitle{Penerapan pada Perencanaan}
+
+	\centering
+	\includegraphics[width=.9\textwidth]{../figures/bhnbangunan-gambar.jpg}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 12: Konstruksi & Struktur
+% ----------------------------------------------------------------------
+\begin{frame}[t,mycolor=digiPH_white,mytitle=standard,light]
+	\frametitle{Pendahuluan}
+	\framesubtitle{Penerapan pada Teknik Konstruksi dan Struktur}
+
+	\utxt{digiPH_gray}{digiPH_black}{\centering\includegraphics[width=0.8\textwidth]{../figures/bhnbangunan-konstruksi mahir.jpg}}
+	\btxt{digiPH_gray}{digiPH_black}{\centering\includegraphics[width=0.8\textwidth]{../figures/bhnbangunan-struktur.jpg}}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 13: Geoteknik & Manajemen
+% ----------------------------------------------------------------------
+\begin{frame}[t,mycolor=digiPH_white,mytitle=standard,light]
+	\frametitle{Pendahuluan}
+	\framesubtitle{Penerapan pada Teknik Geo dan Manajemen Konstruksi}
+	\includegraphics[width=.86\textwidth]{../figures/bhnbangunan-teknik geo.jpg}
+\end{frame}
+
+\begin{frame}[t,mycolor=digiPH_white,mytitle=standard,light]
+	\frametitle{Pendahuluan}
+	\framesubtitle{Penerapan pada Teknik Geo dan Manajemen Konstruksi}
+	\includegraphics[width=.86\textwidth]{../figures/bhnbangunan-manajemen.jpg}
+\end{frame}
+
+
+% ----------------------------------------------------------------------
+% Frame 14: Faktor Pemilihan
+% ----------------------------------------------------------------------
+\begin{frame}[t,mycolor=digiPH_ocean,mytitle=center,dark]
+	\frametitle{Faktor yang Memengaruhi Pemilihan Material Konstruksi:}
+
+	\begin{columns}
+		\begin{column}{0.5\textwidth}
+			\begin{itemize}
+				\item Kekuatan (\textit{Strength})
+				\item Daya tahan (\textit{Durability})
+				\item Beban yang ditentukan (\textit{Prescribed load})
+				\item Kemudahan pelayanan / fungsionalitas (\textit{Serviceability})
+				\item Menarik secara estetika (\textit{Aesthetically pleasing})
+				\item Ramah lingkungan (\textit{Eco-friendly})
+				\item Ekonomis (\textit{Economical})
+			\end{itemize}
+		\end{column}
+		\begin{column}{0.5\textwidth}
+			\centering
+			\includegraphics[width=.9\textwidth]{../figures/bhnbangunan-pilihan.jpg}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 33: Tugas
+% ----------------------------------------------------------------------
+\begin{frame}[t,mybg=bhnbangunan-tugas,mytitle=standard,light]
+	\frametitle{Tugas}
+	\begin{center}
+		\vspace{1cm}
+		\Large Buat esai terkait bahan bangunan \textbf{Kayu}.
+	\end{center}
+\end{frame}
+
+\bibliographystyle{apalike}
+\bibliography{../biblio.bib}
+\end{document}

@@ -1,0 +1,328 @@
+%! TEX root = beton_temu4.tex
+% the main TeX file which is intended to compile, :VimtexReload after adjustment
+% :h vimtex-tex-root
+\documentclass[../matkon.tex]{subfiles}
+
+% Pengaturan opsi slide notes
+% \setbeameroption{show notes on second screen=right}
+
+\begin{document}
+
+% ----------------------------------------------------------------------
+% Frame 1: Definisi Beton
+% ----------------------------------------------------------------------
+\begin{frame}[t,mycolor=digiPH_leaf,mytitle=standard,dark]
+	\frametitle{Beton}
+
+	\only<1->{
+		\utxt{digiPH_gray}{digiPH_black}{\textbf{Beton} adalah adukan yang terdiri dari agregat kasar (kerikil), agregat halus (pasir), bahan perekat (tanah liat, kapur, semen portland), dan air.}
+	}
+
+	\only<2->{
+		\btxt{digiPH_gray}{digiPH_black}{Beton adalah \Huge campuran \normalsize antara semen Portland atau semen hidraulik yang lain, agregat halus, agregat kasar, dan air dengan atau tanpa bahan tambah membentuk massa padat (SNI).}
+	}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 2: Bahan Penyusun
+% ----------------------------------------------------------------------
+\begin{frame}[mytitle=center,t,mybg=bhnbangunan-bglight3.jpg,light]
+
+	\frametitle{Bahan Penyusun}
+
+	\begin{itemize}
+		\item<1-> Semen (\textit{Portland Cement})
+		\item<2-> Air
+		\item<3-> Agregat Halus (Pasir)
+		\item<4-> Agregat Kasar (Batu Pecah / Kerikil)
+	\end{itemize}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 3 & 4: Semen Portland & Gambar
+% ----------------------------------------------------------------------
+\begin{frame}[mytitle=standard,t,mybg=bhnbangunan-bglight4,light]
+
+	\ltxt{digiPH_gray}{digiPH_black}{Semen Portland dibentuk dari oksida-oksida utama yaitu: \textcolor{blue}{Kapur (CaO), Silika (SiO$_2$), Alumina (Al$_2$O$_3$), dan Besi (Fe$_2$O$_3$).}}
+	\rimg{bhnbangunan-semen}
+\end{frame}
+
+\bgdarkimg{bhnbangunan-gunung}
+
+
+% ----------------------------------------------------------------------
+% Frame 5: Sifat Fisik Semen (Blaine)
+% ----------------------------------------------------------------------
+\begin{frame}[t,mybg=bhnbangunan-bglight3.jpg,mytitle=standard,light]
+	\frametitle{Sifat-Sifat Fisika Semen Portland}
+
+	\rtxt{digiPH_white}{digiPH_black}{
+		\begin{itemize}
+			\item<1-> Kehalusan Butir (\textit{Fineness})
+			\item<2-> ASTM mensyaratkan tingkat kehalusan butiran semen pada ayakan No. 200 yang lolos harus sebesar lebih dari 78\%.
+			\item<3-> Tingkat kehalusan semen diuji dengan \textbf{alat Blaine}.
+		\end{itemize}
+	}
+
+	\limg{bhnbangunan-blaine}
+
+	\noc{1}{Kehalusan butir semen akan mempengaruhi proses hidrasi. Semakin halus butiran semen maka luas permukaan butir untuk suatu jumlah berat semen tertentu menjadi lebih besar sehingga jumlah air yang dibutuhkan juga banyak.}
+	\noc{2-}{Semakin halus butiran semen maka proses hidrasinya semakin cepat sehingga semen mempunyai kekuatan awal tinggi. Selain itu butiran semen yang halus akan mengurangi bleeding, tetapi semen cenderung terjadi penyusutan yang besar dan mempermudah terjadinya retak susut pada beton.}
+	\noc{2-}{ASTM merupakan singkatan dari "American Society for Testing and Materials".}
+	\noc{3-}{Bleeding adalah pemisahan air dari campuran beton yang merembes ke permukaan beton waktu diangkut, dipadatkan, atau setelah dipadatkan.}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 6: Berat Jenis Semen
+% ----------------------------------------------------------------------
+\begin{frame}[t,mycolor=digiPH_ocean,mytitle=center,dark]
+	\frametitle{Berat Jenis dan Berat Isi}
+	\rtxt{digiPH_white}{digiPH_black}{
+		Berat jenis semen berkisar antara 3,10 -- 3,30 dengan berat jenis rata-rata sebesar 3,15. BJ semen penting untuk diketahui \Huge \textcolor{blue}{karena dengan mengetahui BJ semen dapat dilihat kualitas semen tersebut.}
+	}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 7 & 8: Waktu Pengikatan Semen
+% ----------------------------------------------------------------------
+\begin{frame}[t,mybg=bhnbangunan-bglight4.jpg,mytitle=standard,light]
+	\only<1->{\vrtwoimg{bhnbangunan-minion}{bhnbangunan-minion}}
+	\only<2->{
+		\ltxt{digiPH_ocean}{digiPH_white}{
+			\begin{center}
+				\Huge Apa lagi tentang \boldblue{semen}??
+			\end{center}
+		}
+	}
+\end{frame}
+
+\begin{frame}[t,mycolor=digiPH_red,mytitle=standard,dark]
+	\only<1->{\vrtwoimg{bhnbangunan-chaeonyol}{bhnbangunan-chaeonyol}}
+	\only<2->{
+		\ltxt{digiPH_ocean}{digiPH_white}{
+			\begin{center}
+				\Huge Waktu \boldblue{pengikatan semen...}
+			\end{center}
+		}
+	}
+
+	\noc{1-}{Waktu ikat adalah waktu yang dibutuhkan semen untuk mengeras mulai semen bereaksi dengan air sampai pasta semen mengeras dan cukup kaku untuk menahan tekanan.}
+	\noc{2-}{Waktu ikat awal (initial setting time), yaitu waktu dari pencampuran semen dengan air sampai pasta semen hilang sifat keplastisannya.}
+	\noc{2-}{Waktu ikat akhir (final setting time), yaitu waktu antara terbentuknya pasta semen sampai beton mengeras.}
+	\noc{2-}{Waktu ikat awal semen biasanya 1-2 jam. Penting untuk mengontrol pekerjaan beton. Kadang diperlukan waktu ikat lebih dari 2 jam untuk tujuan tertentu. Waktu ikat lebih lama berguna untuk transportasi, penuangan, pemadatan, dan finishing beton. Waktu ikat lebih pendek jika suhu melebihi 30°C. Dipengaruhi oleh jumlah air dan kondisi lingkungan.}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 9: Kekuatan Semen
+% ----------------------------------------------------------------------
+\begin{frame}[mybg=bhnbangunan-bglight3.jpg,mytitle=standard,light]
+	\centering
+	\Huge \boldred{Kekuatan Semen}
+
+	\nit{1-}{Kuat tekan semen ini merupakan gambaran kemampuan semen dalam melakukan pengikatan (daya rekatnya) sebagai bahan pengikat.}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 10 & 11: Air & Persyaratan Air
+% ----------------------------------------------------------------------
+\begin{frame}[t,mycolor=digiPH_white,mytitle=standard,light]
+	\frametitle{Air}
+	\centering
+	\includegraphics[height=.95\textheight]{../figures/bhnbangunan-waterfall.jpg}
+
+	\noc{1-}{Tujuan utama dari penggunaan air adalah agar terjadi hidrasi yaitu reaksi kimia antara semen dan air yang menyebabkan campuran ini menjadi keras setelah lewat beberapa waktu tertentu.}
+\end{frame}
+
+\begin{frame}[t,mycolor=digiPH_leaf,mytitle=standard,dark]
+	\frametitle{Persyaratan Air untuk Beton}
+
+	\only<1->{\textit{Ketentuan umum air yang digunakan untuk beton, yaitu:}}\\[10pt]
+	\only<2>{
+		\tabitem Air yang digunakan untuk pembuatan beton \textcolor{blue}{harus bersih, tidak boleh mengandung minyak, asam, alkali, dan garam-garam}. Zat organik atau bahan-bahan lain yang dapat merusak beton dan/atau baja tulangan.
+	}
+	\only<3>{
+		\tabitem Air yang dipergunakan untuk pembuatan beton pratekan dan beton yang di dalamnya akan tertanam logam aluminium serta beton bertulang tidak boleh mengandung sejumlah ion klorida.
+	}
+
+	\noc{1-}{1. Air tawar yang umumnya dapat diminum, baik air yang telah diolah di perusahaan air minum maupun tanpa diolah, dapat dipakai untuk pembuatan beton.}
+	\noc{1-}{2. Sebagai pedoman, kadar ion klorida (Cl) tidak melampaui 500 mg per liter air.}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 12 & 13: Agregat Kasar
+% ----------------------------------------------------------------------
+\begin{frame}[t,mybg=bhnbangunan-bglight2.jpg,mytitle=standard,light]
+	\frametitle{Agregat Kasar}
+
+	Agregat disebut agregat kasar apabila ukurannya sudah melebihi 4,8 mm.\\[10pt]
+	\Huge Sifat agregat kasar \normalsize mempengaruhi kekuatan akhir beton keras dan daya tahannya terhadap disintegrasi beton, cuaca, serta efek-efek perusak lainnya.
+
+	\nit{1-}{Agregat kasar adalah kerikil sebagai hasil disintegrasi alami dari batu atau berupa batu pecah yang diperoleh dari industri pemecah batu dan mempunyai ukuran butir antara 5 mm - 40 mm.}
+\end{frame}
+
+\begin{frame}[t,mycolor=digiPH_gray,mytitle=standard,light]
+	\frametitle{Jenis-Jenis Agregat Kasar yang Umum}
+
+	\begin{itemize}
+		\item<1-> Batu pecah alami
+		\item<2-> Kerikil alami
+		\item<3-> Agregat kasar buatan
+		\item<4-> Agregat untuk pelindung nuklir dan berbobot berat
+	\end{itemize}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 14, 15, 16: Agregat Halus & Sifat Kimia
+% ----------------------------------------------------------------------
+\begin{frame}[t,mycolor=digiPH_gray,mytitle=standard,light]
+	\frametitle{Agregat Halus}
+
+	\begin{itemize}
+		\item<1-> Agregat halus merupakan pengisi yang berupa pasir. Ukurannya bervariasi antara ukuran No. 4 dan No. 100 saringan standar Amerika. Agregat halus yang baik harus bebas dari bahan organik, lempung, dan partikel yang lebih kecil dari saringan No. 100.
+	\end{itemize}
+
+	\noc{1-}{Agregat halus adalah pasir alam sebagai hasil disintegrasi alami dari batu atau berupa batu pecah yang diperoleh dari industri pemecah batu dan mempunyai ukuran butir terbesar 5,0 mm.}
+\end{frame}
+
+\begin{frame}[t,mycolor=digiPH_white,mytitle=standard,light]
+	\frametitle{Berat Jenis Agregat}
+
+	\only<1->{Pengukuran berat jenis agregat diperlukan untuk perencanaan campuran agregat, misalnya dengan aspal. Campuran ini berdasarkan perbandingan berat, karena lebih teliti dibandingkan dengan perbandingan volume dan juga untuk menentukan banyaknya pori agregat.}\\[10pt]
+
+	\only<2->{Berat jenis yang kecil akan mempunyai volume yang besar sehingga dengan berat yang sama akan membutuhkan aspal yang banyak.}
+\end{frame}
+
+\begin{frame}[t,mycolor=digiPH_white,mytitle=standard,light]
+	\frametitle{Kandungan Unsur Kimia Agregat}
+
+	\begin{itemize}
+		\item Kandungan unsur kimia belerang dan senyawa yang terdapat dalam pasir akan membantu terjadinya korosi (karat) di dalam beton.
+		\item Senyawa ini tidak boleh melebihi 1\% berat agregat dihitung sebagai SO$_3$. Pasir alami sering mengandung zat-zat organis yang tercampur (sisa-sisa tanaman, humus, dll). Ini berpengaruh negatif terhadap semen, sebab zat organis yang tercampur dapat membentuk asam organis yang bereaksi dengan semen saat mengeras sehingga mengurangi kekuatan beton.
+	\end{itemize}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 17: Tugas
+% ----------------------------------------------------------------------
+\begin{frame}[t,mybg=bhnbangunan-bglight3.jpg,mytitle=standard,light]
+	\frametitle{Tugas}
+
+	\begin{itemize}
+		\item Jelaskan pembuatan batu bata tanah liat yang terbakar.
+		\item Gambarlah sketsa yang rapi dari:
+		      \begin{itemize}
+			      \item batu bata konvensional, dan
+			      \item batu bata standar yang menunjukkan semua dimensi.
+		      \end{itemize}
+		\item Klasifikasikan batu bata tanah liat yang terbakar.
+	\end{itemize}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 18, 19, 20: Proses Pembuatan & Pengujian Beton
+% ----------------------------------------------------------------------
+\begin{frame}[t,mycolor=digiPH_gray,mytitle=standard,light]
+	\frametitle{Cara Pembuatan Beton}
+
+	\only<1->{
+		\textbf{Menyiapkan Bahan Penyusun}\\[3pt]
+		Dengan cara:
+		\begin{itemize}
+			\item Perbandingan volume, misalnya Pc : Ps : Kr = 1 : 2 : 3
+			\item Perbandingan berat (dengan satuan kg)
+		\end{itemize}
+	}
+
+	\begin{itemize}
+		\item<2-> \textbf{Pencampuran}
+		\item<3-> \textbf{Pengujian Slump}
+	\end{itemize}
+
+	\nit{1-}{Slump adalah salah satu ukuran kekentalan adukan beton yang dinyatakan dalam mm, ditentukan dengan alat kerucut Abram (nilai kelecakan beton).}
+\end{frame}
+
+\begin{frame}[t,mycolor=digiPH_gray,mytitle=standard,light]
+	\frametitle{Pencetakan \& Perawatan}
+
+	\textbf{Pencetakan}\\[5pt]
+	\textbf{Perawatan Beton (\textit{Curing}) selama 28 hari:}
+	\begin{itemize}
+		\item Direndam
+		\item Dibasahi air
+		\item Ditutup karung goni basah
+		\item Dll.
+	\end{itemize}
+\end{frame}
+
+\begin{frame}[t,mycolor=digiPH_white,mytitle=standard,light]
+	\frametitle{Pengujian Laboratorium}
+
+	\textbf{Uji Tekan}\\[3pt]
+	Alat uji: \textit{Compaction Testing Machine}\\[10pt]
+
+	\textbf{Uji Berat Isi Beton}\\[10pt]
+	\textbf{Uji Resapan Air}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 21, 22, 23: Masalah Kerusakan pada Beton
+% ----------------------------------------------------------------------
+\begin{frame}[t,mycolor=digiPH_white,mytitle=standard,light]
+	\frametitle{Pemisahan (\textit{Segregation})}
+
+	Beton dikatakan mengalami pemisahan apabila agregat kasar terpisah dari campuran selama pengangkutan, pengecoran, dan pemadatan sehingga sukar dipadatkan, berongga-rongga, dan tidak homogen. Beton yang berongga-rongga akan berkurang kekuatannya dan mudah pecah.
+\end{frame}
+
+\begin{frame}[t,mycolor=digiPH_white,mytitle=standard,light]
+	\frametitle{\textit{Bleeding}}
+
+	\textit{Bleeding} adalah pemisahan air dari campuran beton yang merembes ke permukaan beton waktu diangkut, dipadatkan, atau setelah dipadatkan.\\[10pt]
+
+	\textit{Bleeding} terjadi karena:
+	\begin{itemize}
+		\item Pemakaian air yang berlebihan;
+		\item Jumlah semen yang kurang;
+		\item Agregat kasar turun karena berat sendiri dan air naik ke permukaan akibat gaya kapiler.
+	\end{itemize}
+	\textit{Bleeding} dapat mengakibatkan permukaan beton rusak dan apabila penguapan lebih cepat dari \textit{bleeding}, beton akan retak-retak.
+\end{frame}
+
+\begin{frame}[t,mycolor=digiPH_white,mytitle=standard,light]
+	\frametitle{Penyusutan (\textit{Shrinkage})}
+
+	Pada proses pengeringan beton terjadi penguapan dari \textit{capillary water} yang menyebabkan terjadinya penyusutan dari volume beton (\textit{shrinkage}).\\[10pt]
+
+	\textit{Shrinkage} ini dipengaruhi oleh:
+	\begin{itemize}
+		\item Komposisi semen,
+		\item Jumlah \textit{mixing water},
+		\item \textit{Concrete mix},
+		\item \textit{Curing condition}.
+	\end{itemize}
+\end{frame}
+
+% ----------------------------------------------------------------------
+% Frame 24 & 25: Klasifikasi Beton Berdasarkan Berat & Kekuatan
+% ----------------------------------------------------------------------
+\begin{frame}[t,mycolor=digiPH_ocean,mytitle=center,dark]
+	\frametitle{Jenis Beton Berdasarkan Berat Jenis}
+
+	\begin{itemize}
+		\item \textbf{Beton Ringan:} Mempunyai berat isi $< 1900\text{ kg/m}^3$. Menggunakan agregat ringan dengan berat isi maksimum $1850\text{ kg/m}^3$ dan harus memenuhi standar kuat tekan/tarik belah structural.
+		\item \textbf{Beton Normal:} Mempunyai berat isi $2200 - 2500\text{ kg/m}^3$.
+		\item \textbf{Beton Berat:} Mempunyai berat isi $> 2500\text{ kg/m}^3$.
+	\end{itemize}
+\end{frame}
+
+\begin{frame}[t,mycolor=digiPH_ocean,mytitle=center,dark]
+	\frametitle{Jenis Beton Berdasarkan Kuat Tekan}
+
+	\begin{itemize}
+		\item \textbf{Beton Ringan Struktur:} Mempunyai kuat tekan $< 1700\text{ kg/cm}^2$.
+		\item \textbf{Beton Ringan Pasangan Batu:} Mempunyai kuat tekan $700 - 1400\text{ kg/cm}^2$.
+		\item \textbf{Beton Normal:} Mempunyai kuat tekan $\approx 2400\text{ kg/cm}^2$.
+		\item \textbf{Beton Berat:} Mempunyai kuat tekan $> 2500\text{ kg/cm}^2$.
+	\end{itemize}
+\end{frame}
+
+\end{document}
